@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Adventure Destinations - Forest</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        
+        .sec {
+            padding-top: 150px; 
+        
+            background-image: url('https://static1.squarespace.com/static/52f29591e4b0d3acccdd6286/530e3b9fe4b070514c3156ab/53153054e4b0cd652c213e33/1393897586947/adventure+hike+clouds+sunset+matera+Rainier+dhb18-041.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff; 
+        }
+        
+        /* Overlay to make text readable */
+        .sec::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.55); 
+            z-index: 0;
+        }
+
+        /* Ensure content has a higher stacking order */
+        .sec > * {
+            position: relative;
+            z-index: 1; 
+        }
+
+        .sec h2 {
+            color: #fff;
+            margin-bottom: 40px;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* =================================== */
+        /* DESTINATION BOX STYLES (MODIFIED) */
+        /* =================================== */
+        .destination-item {
+            /* Changed to a dark, semi-transparent background to blend */
+            background-color: rgba(0, 0, 0, 0.4); 
+            
+            /* Changed border to a light color for visibility against the dark background */
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            
+            /* Adjusted box shadow for a 'lifted' look */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7); 
+            transition: transform 0.2s;
+            
+            /* Changed text color to white for contrast */
+            color: #fff; 
+        }
+        .destination-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+        }
+        .destination-item h3 {
+            /* Changed heading color to white */
+            color: #fff; 
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 15px;
+            /* Changed border color to a faint white */
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 10px;
+        }
+        .destination-item ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 10px;
+        }
+        .destination-item ul li {
+            margin-bottom: 8px;
+            padding-left: 1.5em;
+            position: relative;
+        }
+        .destination-item ul li::before {
+            /* Kept the green leaf but made it slightly brighter */
+            content: '🌿';
+            position: absolute;
+            left: 0;
+            color: #a3ff73; 
+            font-size: 0.9em;
+            line-height: 1.2;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <a href="index.html" class="logo">Forest</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destination.html" class="active">Destination</a></li> 
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+
+    <div class="sec">
+        <h2><b>Top Adventure Destinations</b></h2>
+        <div class="destination-list" style="max-width: 1000px; margin: 0 auto;">
+            
+            <div class="destination-item">
+                <h3>Rishikesh, India</h3>
+                <ul>
+                    <li>White-water rafting on the Ganges</li>
+                    <li>Bungee jumping</li>
+                    <li>Flying fox (ziplining)</li>
+                    <li>Trekking in the Himalayas</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Ladakh (Leh & Zanskar), India</h3>
+                <ul>
+                    <li>High-altitude motorbiking (Manali-Leh highway)</li>
+                    <li>Chadar Trek (frozen river river trek)</li>
+                    <li>River rafting on the Zanskar River</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>New Zealand (Queenstown), Global</h3>
+                <ul>
+                    <li>Bungee jumping (invented here)</li>
+                    <li>Zorbing</li>
+                    <li>Jet boating</li>
+                    <li>Skydiving</li>
+                    <li>Extensive hiking (tramping) trails</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Andaman Islands, India</h3>
+                <ul>
+                    <li>Scuba diving</li>
+                    <li>Snorkeling</li>
+                    <li>Sea walking</li>
+                    <li>Kayaking in the clear waters of Havelock and Neil Islands</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Machu Picchu / Inca Trail, Peru</h3>
+                <ul>
+                    <li>Multi-day trekking (Inca Trail, Lares Trek) through the Andes to reach the ancient Incan citadel</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Bir-Billing, India</h3>
+                <ul>
+                    <li>World-famous paragliding destination, offering some of the best flying conditions globally</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Costa Rica, Global</h3>
+                <ul>
+                    <li>Ziplining through cloud forests</li>
+                    <li>White-water rafting</li>
+                    <li>Volcano hiking</li>
+                    <li>Wildlife spotting in dense jungles</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Meghalaya, India</h3>
+                <ul>
+                    <li>Caving (exploring vast cave systems like Krem Liat Prah)</li>
+                    <li>Trekking to living root bridges</li>
+                    <li>Waterfall rappelling</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>The Himalayas (Nepal), Global</h3>
+                <ul>
+                    <li>High-altitude trekking (Everest Base Camp, Annapurna Circuit)</li>
+                    <li>Mountaineering</li>
+                    <li>Mountain biking</li>
+                </ul>
+            </div>
+            
+            <div class="destination-item">
+                <h3>Goa, India</h3>
+                <ul>
+                    <li>Water sports like parasailing, jet skiing, and windsurfing</li>
+                    <li>Canyoning</li>
+                    <li>Deep-sea diving experiences</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Forest Adventures</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        /* Custom styles for the About page content */
+        .about-content {
+            color: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+        .about-content h3 {
+            color: #fff;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+            padding-bottom: 5px;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .team-member {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .team-member h4 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: var(--primary, #094b65); /* Use primary color for names */
+        }
+        .team-member p {
+            font-size: 0.9em;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <a href="index.html" class="logo">Forest</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="destination.html">Destination</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+
+    <div class="sec">
+        <h2><b>Our Story: Why We Explore</b></h2>
+        <div class="about-content">
+            <p>At Forest Adventures, our mission is simple: to reconnect people with the wild heart of nature through challenging, safe, and sustainable trekking and adventure experiences. We believe the greatest discoveries are made when you step off the beaten path and into the wilderness.</p>
+            
+            <p>Founded by a group of passionate hikers and nature conservationists, we combine deep local knowledge with international safety standards to craft journeys that are as enriching as they are exhilarating. We're committed to Leave No Trace principles, ensuring that the beautiful places we explore remain pristine for generations to come.</p>
+
+            <h3>The Vision</h3>
+            <p>To be the world’s most trusted guide to high-quality, eco-conscious adventure travel, inspiring a global community of mindful explorers.</p>
+
+            <h3>Meet the Trail Blazers</h3>
+            <div class="team-grid">
+                <div class="team-member">
+                    <h4>Alex R. (The Founder)</h4>
+                    <p>Chief Explorer & Strategist</p>
+                </div>
+                <div class="team-member">
+                    <h4>Sam K.</h4>
+                    <p>Head of Logistics & Safety</p>
+                </div>
+                <div class="team-member">
+                    <h4>Dr. Lena V.</h4>
+                    <p>Environmental Consultant & Guide</p>
+                </div>
+                <div class="team-member">
+                    <h4>Chris M.</h4>
+                    <p>Community Outreach & Support</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
